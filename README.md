@@ -27,6 +27,9 @@ The main goal of this project was to fix the naive implementation of 3D renderin
 - [x] Command-line arguments.
 
 ## Build
+> [!NOTE]
+> **Requires a C compiler along with `make`.**
+
 Clone the repository and change into its directory:
 ```bash
 git clone https://github.com/BJL156/Mini-Raster-3D
